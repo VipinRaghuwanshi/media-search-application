@@ -1,20 +1,94 @@
-<<<<<<< HEAD
-# React + Vite
+# 🔎 Media Search Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **React + Redux Toolkit** based web application that allows users to search and explore media content quickly and efficiently.
+The application fetches media data from an external API and displays results in a clean and responsive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search media content instantly
+* ⚡ Fast performance with Redux Toolkit state management
+* 🧠 Centralized state management using Redux
+* 🎨 Clean and responsive user interface
+* ❤️ Save items to a personal collection
+* 📱 Fully responsive design for different screen sizes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# media-search-application
->>>>>>> efcbc618bfe28429db26deab2f5ee94442b4af81
+* ⚛️ **React.js**
+* 🗄 **Redux Toolkit**
+* 🎨 **Tailwind CSS**
+* 🌐 **REST API**
+* ⚡ **Vite**
+
+---
+
+## 📁 Project Structure
+
+```
+src
+ ┣ api
+ ┣ components
+ ┣ features
+ ┃ ┣ collectionSlice.js
+ ┃ ┗ searchSlice.js
+ ┣ pages
+ ┣ redux
+ ┃ ┗ store.js
+ ┣ App.jsx
+ ┗ main.jsx
+```
+
+---
+
+## ⚙️ Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/VipinRaghuwanshi/media-search-application.git
+```
+
+### 2️⃣ Navigate to the project directory
+
+```bash
+cd media-search-application
+```
+
+### 3️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 4️⃣ Run the development server
+
+```bash
+npm run dev
+```
+
+The application will start on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 💡 Key Concepts Used
+
+* Redux Store configuration
+* Redux Toolkit slices
+* React functional components
+* API data fetching
+* Component based architecture
+* Modern UI styling using Tailwind CSS
+
+---
+
+## ⭐ If you found this project useful
+
+Give this repository a **star ⭐** on GitHub.
